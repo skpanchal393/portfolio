@@ -1,5 +1,5 @@
 <!DOCTYPE html>
-<html lang="en-IN" data-theme="dark">
+<html lang="en-IN" data-theme="light">
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
@@ -9,7 +9,7 @@
   <meta name="author" content="Shubham Panchal">
   <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1">
   <link rel="canonical" href="https://skpanchal393.github.io/portfolio/">
-  <meta name="theme-color" content="#0b0b10" media="(prefers-color-scheme: dark)">
+  <meta name="theme-color" content="#0a1628" media="(prefers-color-scheme: dark)">
   <meta name="theme-color" content="#ffffff" media="(prefers-color-scheme: light)">
   <meta name="format-detection" content="telephone=no">
 
@@ -35,7 +35,7 @@
   <link rel="manifest" href="site.webmanifest">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500&family=Space+Grotesk:wght@600;700&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Manrope:wght@600;700;800&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="style.css">
   <script>try{var t=localStorage.getItem('theme');if(t)document.documentElement.dataset.theme=t;}catch(e){}</script>
 
@@ -111,7 +111,7 @@
 
   <header class="nav" id="top">
     <nav class="container nav__inner" aria-label="Main">
-      <a class="logo" href="#top" aria-label="Shubham Panchal – home">Shubham<span>.</span></a>
+      <a class="logo" href="#top" aria-label="Shubham Panchal – home">Shubham Panchal</a>
       <ul class="nav__links" id="navLinks">
         <li><a href="#about">About</a></li>
         <li><a href="#skills">Skills</a></li>
@@ -135,11 +135,10 @@
 
   <main id="main">
     <!-- HERO -->
-    <section class="hero container" aria-labelledby="hero-title">
+    <div class="hero-band"><section class="hero container" aria-labelledby="hero-title">
       <div class="hero__text">
         <p class="badge"><span class="dot"></span> Available now · Immediate joiner</p>
-        <p class="hero__hi">Hi, I'm</p>
-        <h1 id="hero-title">Shubham Panchal</h1>
+                <h1 id="hero-title">Shubham Panchal</h1>
         <p class="hero__role"><span class="hl">Senior Angular &amp; Full Stack Developer</span></p>
         <p class="hero__lead">I build enterprise web apps end to end with <strong>Angular</strong>, <strong>Node.js / NestJS</strong>, <strong>Laravel</strong>, <strong>MongoDB</strong> and <strong>MySQL</strong>. 7 years of experience, from admin platforms with role-based access to live healthcare and e-commerce integrations.</p>
         <p class="hero__meta">
@@ -155,20 +154,18 @@
           </a>
         </div>
       </div>
-      <figure class="code-card" aria-label="Developer summary as code">
-        <div class="code-card__bar"><i></i><i></i><i></i><span>developer.ts</span></div>
-<pre><code><span class="k">const</span> developer = {
-  name: <span class="s">"Shubham Panchal"</span>,
-  role: <span class="s">"Senior Full Stack Developer"</span>,
-  experience: <span class="s">"7 years"</span>,
-  frontend: [<span class="s">"Angular v7 → v20"</span>, <span class="s">"RxJS"</span>],
-  backend: [<span class="s">"NestJS"</span>, <span class="s">"Node.js"</span>, <span class="s">"Laravel"</span>],
-  databases: [<span class="s">"MongoDB"</span>, <span class="s">"MySQL"</span>],
-  location: <span class="s">"Ahmedabad · Remote"</span>,
-  available: <span class="b">true</span>,
-};</code></pre>
-      </figure>
-    </section>
+      <aside class="pcard" aria-label="Profile summary">
+        <div class="pcard__top"><div class="pcard__avatar" aria-hidden="true">SP</div><div><strong>Shubham Panchal</strong><span>Senior Full Stack Developer</span></div></div>
+        <dl>
+          <dt>Experience</dt><dd>7 years</dd>
+          <dt>Core stack</dt><dd>Angular · NestJS · Laravel</dd>
+          <dt>Databases</dt><dd>MongoDB · MySQL</dd>
+          <dt>Location</dt><dd>Ahmedabad, India</dd>
+          <dt>Work mode</dt><dd>Remote · Hybrid · On-site</dd>
+          <dt>Availability</dt><dd>Immediate joiner</dd>
+        </dl>
+      </aside>
+    </section></div>
 
     <!-- TECH STRIP -->
     <div class="strip" aria-label="Technologies">
@@ -198,7 +195,7 @@
     </section>
 
     <!-- SKILLS -->
-    <section class="section container" id="skills" aria-labelledby="skills-title">
+    <div class="band"><section class="section container" id="skills" aria-labelledby="skills-title">
       <p class="eyebrow">Expertise</p>
       <h2 id="skills-title">Skills &amp; technologies</h2>
       <p class="sub">The tools I use every day to design, build and support production applications.</p>
@@ -236,6 +233,7 @@
       </div>
     </section>
 
+  </div>
     <!-- EXPERIENCE -->
     <section class="section container" id="experience" aria-labelledby="exp-title">
       <p class="eyebrow">Career</p>
@@ -364,7 +362,7 @@
     </section>
 
     <!-- SERVICES / HIRE -->
-    <section class="section container" id="services" aria-labelledby="svc-title">
+    <div class="band"><section class="section container" id="services" aria-labelledby="svc-title">
       <p class="eyebrow">Hire me</p>
       <h2 id="svc-title">Looking for an Angular or full stack developer?</h2>
       <p class="sub">I'm open to <strong>full-time roles</strong> (remote, or on-site/hybrid in Ahmedabad and Gandhinagar), <strong>contract</strong> work and <strong>freelance projects</strong> for clients in India and abroad.</p>
@@ -378,6 +376,7 @@
       </div>
     </section>
 
+  </div>
     <!-- EDUCATION -->
     <section class="section container" id="education" aria-labelledby="edu-title">
       <p class="eyebrow">Background</p>

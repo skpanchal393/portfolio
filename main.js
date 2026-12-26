@@ -119,5 +119,9 @@
     location.href = `mailto:skpanchal393@gmail.com?subject=${encodeURIComponent(subject)}&body=${encodeURIComponent(text)}`;
   });
 
+  const bar=document.getElementById('progress');
+  const onScroll=()=>{const d=document.documentElement;bar.style.transform='scaleX('+(d.scrollTop/((d.scrollHeight-d.clientHeight)||1))+')'; if(d.scrollTop<300) document.querySelectorAll('.nav__links a.is-active').forEach(x=>x.classList.remove('is-active'));};
+  addEventListener('scroll',onScroll,{passive:true});onScroll();
+
   document.getElementById('year').textContent = new Date().getFullYear();
 })();
